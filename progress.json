@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:21:09.333Z",
+  "generated_at": "2026-12-01T14:41:58.062Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -66,6 +66,17 @@
       "path": "math/0025-kl-divergence",
       "first_solved_at": "2026-12-01T14:21:07.826Z",
       "last_pushed_at": "2026-12-01T14:21:07.826Z"
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-12-01T14:41:57.264Z",
+      "last_pushed_at": "2026-12-01T14:41:57.264Z"
     }
   }
 }
