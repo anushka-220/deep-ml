@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-05T14:51:11.151Z",
+  "generated_at": "2026-12-01T14:07:36.783Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -44,6 +44,17 @@
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-10-05T14:51:09.544Z",
       "last_pushed_at": "2026-10-05T14:51:09.544Z"
+    },
+    "math:44": {
+      "kind": "math",
+      "id": "44",
+      "title": "Class Imbalance and Proper Scoring",
+      "difficulty": "easy",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/44",
+      "path": "math/0044-class-imbalance-and-proper-scoring",
+      "first_solved_at": "2026-12-01T14:07:34.358Z",
+      "last_pushed_at": "2026-12-01T14:07:34.358Z"
     }
   }
 }
