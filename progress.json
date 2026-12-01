@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:07:36.783Z",
+  "generated_at": "2026-12-01T14:21:09.333Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -55,6 +55,17 @@
       "path": "math/0044-class-imbalance-and-proper-scoring",
       "first_solved_at": "2026-12-01T14:07:34.358Z",
       "last_pushed_at": "2026-12-01T14:07:34.358Z"
+    },
+    "math:25": {
+      "kind": "math",
+      "id": "25",
+      "title": "KL Divergence",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/25",
+      "path": "math/0025-kl-divergence",
+      "first_solved_at": "2026-12-01T14:21:07.826Z",
+      "last_pushed_at": "2026-12-01T14:21:07.826Z"
     }
   }
 }
